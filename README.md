@@ -1,3 +1,5 @@
+## Archived on 2026.07.29 due to deprecation
+
 # ZBStudioAPI
 Contains the Lua stubs for autocompletion in ZeroBrane Studio LUA IDE for the Spring/ Recoil Engine and BAR
 
